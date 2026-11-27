@@ -8,7 +8,6 @@
 
 Site de fã sobre a **Associazione Calcio Milan**, construído do zero com **HTML, CSS e JavaScript puros**, sem frameworks e sem etapa de build. Reúne informações do clube, história, elenco, troféus, ídolos e o estádio San Siro, com foco em design, responsividade e organização do conteúdo.
 
-🔗 **Demo:** `https://SEU-USUARIO.github.io/SEU-REPOSITORIO/`
 
 ![Prévia do site](docs/02-hero.png)
 
